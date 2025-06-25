@@ -1,0 +1,6 @@
+*.mod
+*.o
+plot/*.pdf
+results/*
+results/realizations/*
+results_dynamics/*
