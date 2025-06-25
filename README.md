@@ -2,8 +2,9 @@
 ## Compiling and running the simulation
 
 This project includes a Makefile which should be used in order to compile its
-source code. In order to compile this work one must run:
-
+source code. In order to install and compile this work one must run:
+    
+    $ git clone https://gitlab.com/sohannavarro/hamsterster-complex-network-analysis
     $ make
 
 Compiling this project will produce a set of binary files corresponding to
